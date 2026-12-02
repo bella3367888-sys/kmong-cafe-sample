@@ -230,7 +230,6 @@ blockquote { margin: 0; }
   -webkit-backdrop-filter: saturate(160%) blur(14px);
   backdrop-filter: saturate(160%) blur(14px);
   border-bottom-color: var(--line);
-  box-shadow: 0 10px 30px -24px rgba(44, 34, 30, .5);
 }
 .site-header.is-scrolled .brand__mark { color: var(--terra-dark); border-color: var(--line); }
 .site-header.is-scrolled .brand__ko { color: var(--espresso); }
