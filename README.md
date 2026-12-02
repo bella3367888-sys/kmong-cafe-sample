@@ -11,6 +11,21 @@
 - 라이브: https://bella3367888-sys.github.io/kmong-cafe-sample/
 - GitHub Pages로 배포됩니다.
 
+### 데스크톱 (1440px)
+
+![히어로 — 매장 전경과 영업 상태 배지](assets/img/preview-desktop.jpg)
+
+![시그니처 메뉴 — 커피·논커피·디저트 탭](assets/img/preview-menu.jpg)
+
+![매장 안내 — 영업시간·지도·단체 문의](assets/img/preview-visit.jpg)
+
+### 모바일 (390px)
+
+<p align="center">
+  <img src="assets/img/preview-mobile.jpg" alt="모바일 히어로" width="260">
+  <img src="assets/img/preview-mobile-menu.jpg" alt="모바일 시그니처 메뉴" width="260">
+</p>
+
 ## 구성
 
 | 섹션 | 내용 |
@@ -38,7 +53,7 @@ index.html
 assets/
   css/style.css
   js/main.js
-  img/  hero-store.jpg · hero-store-900.jpg · latte-art.jpg · dessert.jpg · og-cover.jpg
+  img/  hero-store.jpg · hero-store-900.jpg · latte-art.jpg · dessert.jpg · og-cover.jpg · preview-*.jpg
   favicon.svg
 .nojekyll
 ```

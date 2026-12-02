@@ -1111,6 +1111,7 @@ blockquote { margin: 0; }
   .banner__btn { width: 100%; }
   .faq__item summary { font-size: .93rem; }
   .toast { border-radius: 18px; }
+  .to-top { display: none; }
 }
 
 @media (max-width: 380px) {
